@@ -1,0 +1,17 @@
+.container {
+    text-align: center;
+    margin-top: 50px;
+    padding-inline: 20px;
+    background-color: #29c51197;
+    border: 1px solid #cccccca2; 
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
